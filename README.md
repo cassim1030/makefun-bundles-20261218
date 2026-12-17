@@ -1,0 +1,3 @@
+# make.fun transcript bundles 2026-12-18
+vertex-cover-final-20261218.zip sha256 15e32a70f853868b6fca101072cb391dd4f0abfce2fe3efff71f503491dc71f2
+word-frequency-final-20261218.zip sha256 b58c47243260e877a66e7ab681b5380597b9057fbdfac0ae3d0ac54f92a8811d
